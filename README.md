@@ -6,6 +6,12 @@ Part of this code was used with AI. This project was written to give me learning
 This Code is used to connect a GunCon3 Controller to your PC. It does not support IR controls, unfortunately, but that is mainly because I myself do not have the IR sensors. For now, it supports using the right stick as a mouse. This project takes over your keyboard and mouse controls. You may change the settings in your particular instance inside the config.py file.
 (note, using the right stick is a bit of a pain for extended periods of time, this is more of a novelty than a real recommendation).
 
+## Instructions:
+Just run the "main.py" file after your GunCon is plugged in :)
+
+### Note:
+Admittedly I am not sure if this works on other GunCon controllers. I would believe probably not, since this is based somewhat upon the work of [Sonik-BR's](https://github.com/sonik-br) and [GameOtako79's](https://github.com/gameotaku79) work, but this is made in Python instead of a C# based library.
+
 # Third-Party Software Used:
 
 ## libusb
